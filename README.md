@@ -31,7 +31,7 @@
 
 ## About
 
-**4.5 years as an Integration Business Analyst in FinTech** — including six months onsite at First Abu Dhabi Bank (UAE) — gave me the domain depth. I understand the financial data that flows through the systems I build, not just the pipelines that carry it.
+**4.5 years as an Integration Business Analyst in FinTech and 1 year of Data Engineering** — including six months onsite at First Abu Dhabi Bank (UAE) — gave me the domain depth. I understand the financial data that flows through the systems I build, not just the pipelines that carry it.
 
 Now I'm building the infrastructure and operational depth to match: production-deployed platforms, real incident response, real cost-managed cloud architectures. I run a structured 20-week engineering programme. Every project has a correctness constraint, a live deployment, and a postmortem when something breaks.
 
