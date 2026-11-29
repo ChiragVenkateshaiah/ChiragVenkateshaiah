@@ -62,17 +62,19 @@ All decisions in Architecture Decision Records. Deployed on EC2, managed via Ans
 </td>
 <td valign="top" width="50%">
 
-### [cerberus](https://github.com/ChiragVenkateshaiah/cerberus)
-`AWS` `EMR Serverless` `Athena` `S3 Iceberg` `dbt` `Airflow` `OpenTofu`
+### [cerberus-platform](https://github.com/ChiragVenkateshaiah/cerberus-platform)
+`AWS` `Terraform` `Spark on EKS` `Apache Iceberg` `dbt` `Athena` `Step Functions` `CloudFront`
 
-Serverless-first AWS data engineering platform running in `ap-south-1`.
+A production-style AWS lakehouse, built and operated as code. Synthetic payments
+data flows through an S3 medallion (bronze, silver, gold) with Spark on EKS, dbt
+and Athena on Iceberg. Compute exists only while a run needs it.
 
-Replaced an EC2-based architecture after cost analysis proved a 2× runway extension
-on fixed AWS credits — EMR Serverless bills at $0 when idle, vs. continuous EBS
-billing even for a stopped EC2.
-
-Infrastructure provisioned with OpenTofu. Budget alerts ($10 warn / $15 ceiling)
-and CloudWatch observability wired from the first commit, not as an afterthought.
+- **100M events** end to end, from no compute back to no compute
+- **Launch Day:** a 1/8,000-scale recreation of the GTA VI download surge on
+  CloudFront. 1,000,001 licence checks with 0 failures, and a 400-request
+  stampede that reached storage only 8 times
+- 30 Architecture Decision Records, a Well-Architected review per phase, and
+  CI/CD through GitHub Actions with OIDC
 
 </td>
 </tr>
